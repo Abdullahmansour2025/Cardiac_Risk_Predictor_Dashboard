@@ -31,7 +31,7 @@ This project involves the development of an **interactive dashboard** designed t
 
 ## How to Use
 
-1.  Download the `Cardiac_Risk_Predictor.xlsx` file from this repository.
+1.  Download the `Cardiac_Risk_Predictor_Dashboard` file from this repository.
 2.  Open the file in Microsoft Excel (version 2016 or later is recommended for full interactivity).
 3.  Navigate to the 'Dashboard' sheet.
 4.  Utilize the interactive filters (Gender, Age Group) on the left side to explore specific segments of the data.
